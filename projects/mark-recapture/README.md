@@ -27,4 +27,4 @@ assert chapman(10,10,10)==10
 - Vary the input parameters and explain the changes.
 - Identify assumptions and limitations before applying the method to real data.
 
-AI-assisted starter exercise for learning; not independent experimental research.
+Starter exercise for learning; not independent experimental research.
