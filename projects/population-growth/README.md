@@ -33,4 +33,4 @@ if __name__ == "__main__":
 - How do results change when input values change?
 - What additional data or validation would improve this approach?
 
-*Starter project developed with AI assistance for learning; further validation, personal interpretation and extensions are planned.*
+*Starter project developed for learning; further validation, personal interpretation and extensions are planned.*
