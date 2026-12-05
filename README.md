@@ -33,6 +33,15 @@ These AI-assisted starter exercises use simulated or hypothetical inputs. They a
 - **[Genetic drift simulation](projects/genetic-drift/README.md)** — Use a seeded Wright–Fisher simulation to compare allele-frequency variation in different population sizes.
 - **[Cardiovascular physiology calculations](projects/cardiovascular-model/README.md)** — Explore how heart rate and stroke volume affect cardiac output in hypothetical examples; educational only.
 
+- **[Forest canopy and plant diversity](projects/canopy-diversity/README.md)** — Compare canopy openness with species richness using synthetic quadrat observations.
+- **[Eutrophication and algal growth](projects/eutrophication/README.md)** — Explore nutrient-limited growth with a simple saturation model.
+- **[Predator–prey dynamics](projects/predator-prey/README.md)** — Simulate Lotka–Volterra dynamics using Euler integration.
+- **[Mark–recapture estimation](projects/mark-recapture/README.md)** — Estimate abundance using the Chapman estimator from hypothetical capture histories.
+- **[DNA sequence analysis](projects/dna-sequence-analysis/README.md)** — Calculate GC content, reverse complements and motif counts in an invented DNA sequence.
+- **[Forest structure analysis](projects/forest-structure/README.md)** — Calculate tree basal area and diameter classes using synthetic DBH measurements.
+- **[Plant growth and salinity](projects/plant-salinity/README.md)** — Compare relative growth rates under hypothetical control and salt treatments.
+- **[Neuronal membrane potential](projects/neuron-membrane/README.md)** — Explore passive membrane voltage relaxation; this is not a full action-potential model.
+
 ### 📊 Skills & learning
 
 - **Field and lab:** ecological sampling, species identification, experimental design
