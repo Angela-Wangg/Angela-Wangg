@@ -31,4 +31,4 @@ assert all(n>0 and p>0 for _,n,p in simulate())
 - Vary the input parameters and explain the changes.
 - Identify assumptions and limitations before applying the method to real data.
 
-AI-assisted starter exercise for learning; not independent experimental research.
+Starter exercise for learning; not independent experimental research.
