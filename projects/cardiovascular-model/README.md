@@ -1,32 +1,40 @@
 # Cardiovascular physiology calculations
 
-Explore how heart rate and stroke volume affect cardiac output in hypothetical examples; educational only.
+**Type:** Computational learning exercise | **Data:** Hypothetical input values
 
-## Purpose
+## Biological question
 
-A beginner-friendly computational biology learning exercise. All inputs are hypothetical or simulated, not experimental results or clinical recommendations.
+How does changing heart rate or stroke volume affect calculated cardiac output?
 
-## Run locally
+## Method
 
-Save this code as `analysis.py` and run `python3 analysis.py`. No third-party packages are required.
+Cardiac output (L/min) = heart rate (beats/min) × stroke volume (mL/beat) ÷ 1,000.
 
-```python
-def cardiac_output(heart_rate, stroke_volume):
-    if heart_rate < 0 or stroke_volume < 0:
-        raise ValueError("Inputs must be nonnegative")
-    return heart_rate * stroke_volume / 1000
+The script evaluates four hypothetical input pairs and checks a unit-conversion example.
 
-if __name__ == "__main__":
-    print("heart_rate_bpm,stroke_volume_ml,cardiac_output_l_min")
-    for hr, sv in [(60,70),(75,70),(100,80),(120,90)]:
-        print(f"{hr},{sv},{cardiac_output(hr,sv):.2f}")
-    assert cardiac_output(75,80) == 6.0
+## Reproduce
+
+Use Python 3.10+ with no third-party packages.
+
+```bash
+python3 analysis.py
 ```
 
-## Reflection prompts
+## Example output (hypothetical inputs)
 
-- What assumptions does the model make?
-- How do results change when input values change?
-- What additional data or validation would improve this approach?
+| Heart rate (beats/min) | Stroke volume (mL/beat) | Calculated cardiac output (L/min) |
+| ---: | ---: | ---: |
+| 60 | 70 | 4.20 |
+| 75 | 70 | 5.25 |
+| 100 | 80 | 8.00 |
+| 120 | 90 | 10.80 |
 
-*Starter project developed for learning; further validation, personal interpretation and extensions are planned.*
+For example, 75 beats/min × 70 mL/beat = 5,250 mL/min = 5.25 L/min.
+
+## Limitations
+
+The calculation demonstrates a basic relationship, not a physiological simulation or individualized health assessment. In a real body, heart rate and stroke volume may change together through complex regulation. These invented examples are educational, not clinical recommendations.
+
+## Next steps
+
+Explore the mathematical impact of changing only one variable at a time.

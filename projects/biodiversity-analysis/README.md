@@ -1,42 +1,40 @@
 # Biodiversity analysis
 
-Calculate species richness, Shannon diversity and evenness from explicitly synthetic ecological samples.
+**Type:** Computational learning exercise | **Data:** Synthetic species counts
 
-## Purpose
+## Biological question
 
-A beginner-friendly computational biology learning exercise. All inputs are hypothetical or simulated, not experimental results or clinical recommendations.
+How do richness, Shannon diversity and evenness differ between two example communities?
 
-## Run locally
+## Method
 
-Save this code as `analysis.py` and run `python3 analysis.py`. No third-party packages are required.
+- Richness (S): number of species with a positive count.
+- Shannon diversity (H'): negative sum of p × ln(p), where p is each species' relative abundance.
+- Pielou's evenness (J): H' divided by ln(S) when S is greater than one.
 
-```python
-import math
+The script compares invented abundance counts labeled closed canopy and open canopy. These are not samples from an actual site.
 
-# Synthetic observations for learning; not field data.
-sites = {"Closed canopy": [12, 8, 4, 1], "Open canopy": [8, 7, 6, 5, 4]}
+## Reproduce
 
-def diversity(counts):
-    positive = [n for n in counts if n > 0]
-    total = sum(positive)
-    if not total:
-        return 0, 0.0, 0.0
-    richness = len(positive)
-    shannon = -sum((n/total)*math.log(n/total) for n in positive)
-    evenness = shannon/math.log(richness) if richness > 1 else 0.0
-    return richness, shannon, evenness
+Use Python 3.10+ with no third-party packages.
 
-if __name__ == "__main__":
-    for site, counts in sites.items():
-        s, h, j = diversity(counts)
-        print(f"{site}: richness={s}, Shannon={h:.3f}, evenness={j:.3f}")
-    assert diversity([1,1])[2] == 1.0
+```bash
+python3 analysis.py
 ```
 
-## Reflection prompts
+## Example output (synthetic inputs)
 
-- What assumptions does the model make?
-- How do results change when input values change?
-- What additional data or validation would improve this approach?
+| Example community | Richness | Shannon diversity | Evenness |
+| --- | ---: | ---: | ---: |
+| Closed canopy | 4 | 1.139 | 0.822 |
+| Open canopy | 5 | 1.581 | 0.982 |
 
-*Starter project developed for learning; further validation, personal interpretation and extensions are planned.*
+In this example, the open-canopy counts include more species and distribute individuals more evenly, producing higher Shannon diversity. The example demonstrates how indices capture different aspects of community composition.
+
+## Limitations
+
+The examples differ in total abundance and are not standardized field samples. They cannot establish a real difference between canopy types. For actual field data, consider sampling effort, identification accuracy and replication.
+
+## Next steps
+
+Change the abundance distribution while holding richness constant and compare how the indices respond.
