@@ -1,59 +1,53 @@
-<h1 align="center">Hi, I'm Angela Wang 🌿</h1>
-<p align="center"><strong>Life Sciences Undergraduate · University of Toronto Scarborough</strong></p>
-<p align="center">Human biology • Ecology • Conservation & biodiversity</p>
+# Angela Wang
 
----
+**Life Sciences Undergraduate | University of Toronto Scarborough**
 
-### About me
+Human biology · Ecology · Conservation and biodiversity
 
-I'm an undergraduate student interested in understanding biology across scales, from human physiology to ecosystems. I'm building this portfolio to document my scientific learning, explore research questions, and develop reproducible data-analysis skills.
+[Personal website](https://angela-wangg.github.io/) | [LinkedIn](https://www.linkedin.com/in/angela-wang-b66b1b342) | [Email](mailto:realangela.wang@mail.utoronto.ca)
 
-### 🔬 Research interests
+I'm interested in biological research across scales, from human physiology to ecosystems. I'm developing skills in ecological field methods, scientific communication and reproducible data analysis.
 
-- Plant ecology, biodiversity and conservation
-- Human anatomy and physiology
-- Ecological field methods and quantitative biology
-- Scientific communication and evidence-based research
+## Academic coursework and field methods
 
-### 🌱 Selected academic projects
+These are course-related experiences, separate from the synthetic computational exercises below.
 
-| Project | Focus |
+| Academic work | Focus |
 | --- | --- |
-| Forest canopy & understory diversity | Research proposal exploring relationships between canopy openness and plant diversity |
-| Ecological field methods | Experience with vegetation surveys, tree measurements and insect sampling |
+| Forest canopy and understory diversity | Course research proposal exploring canopy openness and plant diversity |
+| Ecological field methods | Vegetation surveys, tree measurements and insect sampling |
 | Plant biodiversity guide | Botanical identification and seasonal field observations |
-| Population genetics | Exploring genetic drift and population size through coursework |
+| Population genetics | Coursework exploring genetic drift and population size |
 
-### 💻 Computational biology portfolio
+## Featured computational learning projects
 
- These are learning projects I came up with, not original experimental findings.
+These beginner Python exercises use synthetic or hypothetical inputs, not original experimental findings.
 
-- **[Biodiversity analysis](projects/biodiversity-analysis/README.md)** : Calculate species richness, Shannon diversity and evenness from explicitly synthetic ecological samples.
-- **[Population growth modeling](projects/population-growth/README.md)** : Compare exponential and logistic population growth through a simple discrete-time simulation.
-- **[Genetic drift simulation](projects/genetic-drift/README.md)** : Use a seeded Wright–Fisher simulation to compare allele-frequency variation in different population sizes.
-- **[Cardiovascular physiology calculations](projects/cardiovascular-model/README.md)** : Explore how heart rate and stroke volume affect cardiac output in hypothetical examples; educational only.
+| Project | Method |
+| --- | --- |
+| [Forest canopy and plant diversity](projects/canopy-diversity/README.md) | Compare canopy openness with species richness using synthetic quadrat observations. |
+| [Biodiversity analysis](projects/biodiversity-analysis/README.md) | Calculate species richness, Shannon diversity and evenness from explicitly synthetic ecological samples. |
+| [Genetic drift simulation](projects/genetic-drift/README.md) | Use a seeded Wright-Fisher simulation to compare allele-frequency variation in different population sizes. |
+| [Cardiovascular physiology calculations](projects/cardiovascular-model/README.md) | Explore how heart rate and stroke volume affect cardiac output in hypothetical examples; educational only. |
 
-- **[Forest canopy and plant diversity](projects/canopy-diversity/README.md)** : Compare canopy openness with species richness using synthetic quadrat observations.
-- **[Eutrophication and algal growth](projects/eutrophication/README.md)** : Explore nutrient-limited growth with a simple saturation model.
-- **[Predator–prey dynamics](projects/predator-prey/README.md)** : Simulate Lotka–Volterra dynamics using Euler integration.
-- **[Mark–recapture estimation](projects/mark-recapture/README.md)** : Estimate abundance using the Chapman estimator from hypothetical capture histories.
-- **[DNA sequence analysis](projects/dna-sequence-analysis/README.md)** : Calculate GC content, reverse complements and motif counts in an invented DNA sequence.
-- **[Forest structure analysis](projects/forest-structure/README.md)** : Calculate tree basal area and diameter classes using synthetic DBH measurements.
-- **[Plant growth and salinity](projects/plant-salinity/README.md)** : Compare relative growth rates under hypothetical control and salt treatments.
-- **[Neuronal membrane potential](projects/neuron-membrane/README.md)** : Explore passive membrane voltage relaxation; this is not a full action-potential model.
+## More learning projects
 
-### 📊 Skills & learning
+- [Population growth modeling](projects/population-growth/README.md) - Compare exponential and logistic population growth through a simple discrete-time simulation.
+- [Eutrophication and algal growth](projects/eutrophication/README.md) - Explore nutrient-limited growth with a simple saturation model.
+- [Predator-prey dynamics](projects/predator-prey/README.md) - Simulate Lotka-Volterra dynamics using Euler integration.
+- [Mark-recapture estimation](projects/mark-recapture/README.md) - Estimate abundance using the Chapman estimator from hypothetical capture histories.
+- [DNA sequence analysis](projects/dna-sequence-analysis/README.md) - Calculate GC content, reverse complements and motif counts in an invented DNA sequence.
+- [Forest structure analysis](projects/forest-structure/README.md) - Calculate tree basal area and diameter classes using synthetic DBH measurements.
+- [Plant growth and salinity](projects/plant-salinity/README.md) - Compare relative growth rates under hypothetical control and salt treatments.
+- [Neuronal membrane potential](projects/neuron-membrane/README.md) - Explore passive membrane voltage relaxation; this is not a full action-potential model.
 
-- **Field and lab:** ecological sampling, species identification, experimental design
-- **Data analysis:** spreadsheets, descriptive statistics, scientific graphs and interpretation
-- **Currently exploring:** R, Python, reproducible workflows and scientific visualization
+## Skills and ongoing learning
 
-### 🤝 Let's connect
+- Field and lab coursework: ecological sampling, species identification and experimental design
+- Data analysis: spreadsheets, descriptive statistics, scientific graphs and interpretation
+- Currently exploring: Python, R and reproducible workflows
 
-I'm interested in opportunities to learn from research teams, contribute to biological research, and build practical skills in data analysis and field science.
+## Research interests
 
-*This portfolio is a work in progress. Projects feature clearly labeled learning exercises and will be expanded with personal analysis and appropriately shareable data.*
+Plant ecology, biodiversity conservation, human anatomy and physiology, and quantitative biology. I'm interested in undergraduate research opportunities that help me develop practical field and analytical skills.
 
----
-
-<p align="center">Curiosity • Scientific integrity • Continuous learning</p>

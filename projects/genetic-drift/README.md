@@ -1,37 +1,39 @@
 # Genetic drift simulation
 
-Use a seeded Wright–Fisher simulation to compare allele-frequency variation in different population sizes.
+**Type:** Computational learning exercise | **Data:** Seeded simulated allele frequencies
 
-## Purpose
+## Biological question
 
-A beginner-friendly computational biology learning exercise. All inputs are hypothetical or simulated, not experimental results or clinical recommendations.
+How does population size affect random changes in allele frequency under a simple neutral model?
 
-## Run locally
+## Method
 
-Save this code as `analysis.py` and run `python3 analysis.py`. No third-party packages are required.
+The existing Wright-Fisher simulation begins at allele frequency 0.5, samples 2N alleles per generation, and runs 200 replicates of 40 generations for population sizes 10, 50 and 200. Random seed 42 makes the example reproducible with the supplied script.
 
-```python
-import random
-import statistics
+## Reproduce
 
-def simulate(size, generations, rng):
-    p = 0.5
-    for _ in range(generations):
-        p = sum(rng.random() < p for _ in range(2*size))/(2*size)
-    return p
+Use Python 3.10+ with no external packages.
 
-if __name__ == "__main__":
-    rng = random.Random(42)
-    for size in (10, 50, 200):
-        outcomes = [simulate(size, 40, rng) for _ in range(200)]
-        fixed = sum(p in (0,1) for p in outcomes)
-        print(f"N={size}: variance={statistics.pvariance(outcomes):.4f}; fixation/loss={fixed/len(outcomes):.1%}")
+```bash
+python3 analysis.py
 ```
 
-## Reflection prompts
+## Example output (simulated inputs)
 
-- What assumptions does the model make?
-- How do results change when input values change?
-- What additional data or validation would improve this approach?
+| Population size (N) | Final allele-frequency variance | Fixation or loss |
+| ---: | ---: | ---: |
+| 10 | 0.2153 | 82.5% |
+| 50 | 0.0838 | 11.0% |
+| 200 | 0.0231 | 0.0% |
 
-*Starter project developed for learning; further validation, personal interpretation and extensions are planned.*
+![Bar chart comparing simulated fixation or loss percentages at three population sizes](figures/results.svg)
+
+Smaller populations show greater variance and more fixation or loss in this particular simulation. This is consistent with stronger random genetic drift in smaller populations under the model's assumptions. The simulation is not an experimental finding.
+
+## Limitations
+
+The model assumes discrete generations, a constant diploid population size, neutral alleles and random sampling; it excludes selection, migration and mutation. Results vary with the seed, number of replicates and number of generations.
+
+## Next steps
+
+Repeat with other seeds and investigate trajectories across generations.

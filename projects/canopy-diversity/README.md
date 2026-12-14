@@ -1,29 +1,38 @@
 # Forest canopy and plant diversity
 
-Compare canopy openness with species richness using synthetic quadrat observations.
+**Type:** Computational learning exercise | **Data:** Seven invented quadrat observations
 
-## Learning objective
+## Biological question
 
-Explore a biological question through computation. Inputs are invented or hypothetical, not actual research data.
+How can canopy openness (%) be compared with understory plant species richness (number of species per quadrat)? This is a synthetic exercise related to an ecology coursework topic; it is not a report of field measurements.
 
-## Python example
+## Method
 
-Copy into `analysis.py` and run with Python 3.10+ (standard library only).
+The script calculates Pearson's correlation coefficient between openness and richness, along with mean richness. The seven sample pairs are explicitly synthetic and are included in the script.
 
-```python
-import statistics
-# Synthetic (openness %, richness) pairs
-samples = [(15,3),(25,4),(35,5),(45,4),(55,7),(65,8),(75,7)]
-x,y = zip(*samples)
-print("Pearson correlation:", round(statistics.correlation(x,y),3))
-print("Mean richness:", round(statistics.mean(y),2))
-assert statistics.correlation([1,2,3],[2,4,6]) > .999
+## Reproduce
+
+Use Python 3.10 or newer. No external packages are required.
+
+```bash
+python3 analysis.py
 ```
+
+## Example output (synthetic inputs)
+
+```text
+Pearson correlation: 0.892
+Mean richness: 5.43
+```
+
+![Scatterplot of seven synthetic quadrats showing openness and richness](figures/results.svg)
+
+The positive correlation describes the pattern in these invented observations only. It does not establish a relationship in a real forest or demonstrate that canopy openness causes changes in richness.
+
+## Limitations
+
+There are only seven hypothetical observations. Real analyses would need documented sampling, checks for confounding factors, and attention to independence and the assumptions behind correlation. No field data are included.
 
 ## Next steps
 
-- Run the example and inspect the output.
-- Vary the input parameters and explain the changes.
-- Identify assumptions and limitations before applying the method to real data.
-
-Starter exercise for learning; not independent experimental research.
+Explore sensitivity to the sample values and compare with appropriately shareable, documented field data if available.
